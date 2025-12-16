@@ -4,10 +4,10 @@
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
 		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap-theme.min.css">
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
 		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
 
         <title>QR code generator</title>
+        <link rel="icon" type="image/svg" href="icon.svg">
         <link rel="stylesheet" href="css/style.css">
         <script src="script/generate_qr_code.js"></script>
     </head>
@@ -20,7 +20,7 @@
                 </div>
                 
                 <div class="col-md-3">
-                    <form class="form-horizontal" method="post" id="codeForm" onsubmit="return false">
+                    <form class="form-horizontal" method="post" id="codeForm" onsubmit="return generateQRCode();">
                         <div class="form-group">
                             <label class="control-label">Information to code: </label>
                             <input class="form-control col-xs-1" id="content" type="text" required="required">
@@ -46,7 +46,7 @@
                 </div>
                 
                 <div class="col-md-6">
-                    <div class="showQRCode"></div>
+                    <div class="showQRCode" id="showQRCode"></div>
                 </div>
             </div>
         </div>
